@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Radha Krishna PG - Premium PG Accommodation in Hinjawadi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4a148c;
+            --secondary-color: #ff6f00;
+            --accent-color: #ffab40;
+            --light-bg: #f9f9f9;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar-brand img {
+            height: 50px;
+        }
+        
+        .nav-link {
+            color: var(--primary-color);
+            font-weight: 500;
+            margin: 0 10px;
+        }
+        
+        .nav-link:hover {
+            color: var(--secondary-color);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+        
+        .btn-primary {
+            background-color: var(--secondary-color);
+            border: none;
+            padding: 12px 30px;
+            font-weight: 600;
+            border-radius: 30px;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--accent-color);
+        }
+        
+        .feature-box {
+            padding: 30px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 3px;
+            background-color: var(--secondary-color);
+            bottom: -10px;
+            left: 25%;
+        }
+        
+        .pg-card {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            transition: transform 0.3s;
+        }
+        
+        .pg-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pg-img {
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .pg-location {
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+        
+        .amenities-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .amenities-list li {
+            margin-bottom: 10px;
+        }
+        
+        .amenities-list li i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+        
+        .testimonial-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .rating {
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 50px 0 20px;
+        }
+        
+        .footer-links h5 {
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--accent-color);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            margin-top: 30px;
+        }
+        
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--accent-color);
+        }
+        
+        .gallery-img {
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top" >
+        <div class="container" >
+            <div style="display: flex; align-items: center; gap: 10px; justify-content: flex-start;">
+                <img src="logo.webp" style="border-radius: 50%; width: 60px; height: 60px; object-fit: cover;" alt="Logo">
+                <span style="font-size: 18px; font-weight: bold;">SRI RADHA KRISHNA PG</span>
+              </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#locations">Our Locations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                </ul>
+                <a href="#contact" class="btn btn-primary ms-lg-3">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Premium PG Accommodation in Hinjawadi</h1>
+            <p class="hero-subtitle">Experience comfort, convenience and community at Sri Radha Krishna PG</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#locations" class="btn btn-primary">Explore Our PGs</a>
+                <a href="#contact" class="btn btn-outline-light">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title">Why Choose Us</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Premium Facilities</h3>
+                        <p>Fully furnished rooms with modern amenities to make your stay comfortable and convenient.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Delicious Meals</h3>
+                        <p>Nutritious and hygienic home-style meals prepared with care and served fresh daily.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Safe & Secure</h3>
+                        <p>24/7 security, CCTV surveillance and controlled access for complete peace of mind.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title">Our PG Locations</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="pg-card">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid pg-img" alt="Mukai Nagar PG">
+                        <div class="p-4">
+                            <h3>Sri Radha Krishna PG - Mukai Nagar</h3>
+                            <p class="pg-location"><i class="fas fa-map-marker-alt"></i> Mukai Nagar, Hinjawadi Phase 1, Pune</p>
+                            <p>Our flagship property offering premium accommodation with all modern amenities just minutes from IT parks.</p>
+                            <ul class="amenities-list">
+                                <li><i class="fas fa-check"></i> AC & Non-AC Rooms Available</li>
+                                <li><i class="fas fa-check"></i> Free High-Speed WiFi</li>
+                                <li><i class="fas fa-check"></i> Daily Housekeeping</li>
+                                <li><i class="fas fa-check"></i> 3 Times Delicious Meals</li>
+                                <li><i class="fas fa-check"></i> Laundry Service</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <a href="https://maps.app.goo.gl/RPyj8T9cWTYHpPHx5" target="_blank" class="btn btn-outline-primary">View on Map</a>
+                                <a href="#contact" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="pg-card">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid pg-img" alt="Lakshmi Chowk PG">
+                        <div class="p-4">
+                            <h3>Sri Radha Krishna PG - Lakshmi Chowk</h3>
+                            <p class="pg-location"><i class="fas fa-map-marker-alt"></i> Lakshmi Chowk, Hinjawadi Phase 1, Pune</p>
+                            <p>Our newest property with contemporary design and premium facilities in the heart of Hinjawadi.</p>
+                            <ul class="amenities-list">
+                                <li><i class="fas fa-check"></i> AC & Non-AC Rooms Available</li>
+                                <li><i class="fas fa-check"></i> Free High-Speed WiFi</li>
+                                <li><i class="fas fa-check"></i> Daily Housekeeping</li>
+                                <li><i class="fas fa-check"></i> 3 Times Delicious Meals</li>
+                                <li><i class="fas fa-check"></i> Power Backup</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center mt-4">
+                                <a href="https://maps.app.goo.gl/2vtxPgTRDELKoKdDA" target="_blank" class="btn btn-outline-primary">View on Map</a>
+                                <a href="#contact" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title">Gallery</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid gallery-img" alt="PG Room">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1582719471383-0d5d0a4a0f91?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid gallery-img" alt="Dining Area">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid gallery-img" alt="Common Area">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid gallery-img" alt="Study Area">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid gallery-img" alt="Bathroom">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" class="img-fluid gallery-img" alt="Kitchen">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title">What Our Residents Say</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"I've been staying at Sri Radha Krishna PG for 8 months now and it feels like home. The food is delicious and the staff is very helpful. Highly recommended!"</p>
+                        <p class="testimonial-author">- Rahul Sharma, Software Engineer</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Clean rooms, good food, and excellent WiFi. The location is perfect with easy access to offices and shopping areas. Best PG in Hinjawadi!"</p>
+                        <p class="testimonial-author">- Priya Patel, IT Professional</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"As a newcomer to Pune, I was nervous about finding good accommodation. Sri Radha Krishna PG made my transition smooth with their welcoming environment."</p>
+                        <p class="testimonial-author">- Ankit Verma, Fresher</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="reviews.html" class="btn btn-outline-primary">Read More Reviews</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center section-title">Contact Us</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="p-4 bg-white rounded shadow-sm">
+                        <h3 class="mb-4">Book Your Stay</h3>
+                        <form id="bookingForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="pgLocation" class="form-label">Preferred PG Location</label>
+                                <select class="form-select" id="pgLocation" required>
+                                    <option value="">Select Location</option>
+                                    <option value="Mukai Nagar">Mukai Nagar, Hinjawadi Phase 1</option>
+                                    <option value="Lakshmi Chowk">Lakshmi Chowk, Hinjawadi Phase 1</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="roomType" class="form-label">Room Type</label>
+                                <select class="form-select" id="roomType" required>
+                                    <option value="">Select Room Type</option>
+                                    <option value="AC Single">AC Single Room</option>
+                                    <option value="Non-AC Single">Non-AC Single Room</option>
+                                    <option value="AC Sharing">AC Sharing Room</option>
+                                    <option value="Non-AC Sharing">Non-AC Sharing Room</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Additional Requirements</label>
+                                <textarea class="form-control" id="message" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="p-4">
+                        <h3 class="mb-4">Our Contact Information</h3>
+                        <div class="contact-info mb-4">
+                            <p><i class="fas fa-phone-alt"></i> <strong>Phone:</strong> +91 9876543210, +91 9876543211</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> info@sriradhakrishnapg.com</p>
+                            <p><i class="fas fa-clock"></i> <strong>Office Hours:</strong> 9:00 AM - 8:00 PM (Daily)</p>
+                        </div>
+                        <div class="mb-4">
+                            <h4>Mukai Nagar Location</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> Shop No. 5, Sai Heritage, Near Mukai Chowk, Mukai Nagar, Hinjawadi Phase 1, Pune, Maharashtra 411057</p>
+                            <a href="https://maps.app.goo.gl/RPyj8T9cWTYHpPHx5" target="_blank" class="btn btn-sm btn-outline-primary">View on Map</a>
+                        </div>
+                        <div class="mb-4">
+                            <h4>Lakshmi Chowk Location</h4>
+                            <p><i class="fas fa-map-marker-alt"></i> 2nd Floor, Radha Krishna Complex, Near Lakshmi Chowk, Hinjawadi Phase 1, Pune, Maharashtra 411057</p>
+                            <a href="https://maps.app.goo.gl/2vtxPgTRDELKoKdDA" target="_blank" class="btn btn-sm btn-outline-primary">View on Map</a>
+                        </div>
+                        <div class="mt-4">
+                            <h4>Follow Us</h4>
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                                <a href="#"><i class="fab fa-google"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>About Sri Radha Krishna PG</h5>
+                    <p>Providing premium PG accommodation in Hinjawadi since 2015. We pride ourselves on offering comfortable, safe and convenient living spaces for working professionals and students.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#locations">Our PGs</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Our Locations</h5>
+                    <ul>
+                        <li><a href="https://maps.app.goo.gl/RPyj8T9cWTYHpPHx5" target="_blank">Mukai Nagar PG</a></li>
+                        <li><a href="https://maps.app.goo.gl/2vtxPgTRDELKoKdDA" target="_blank">Lakshmi Chowk PG</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul>
+                        <li><i class="fas fa-phone-alt me-2"></i> +91 9876543210</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@sriradhakrishnapg.com</li>
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Hinjawadi Phase 1, Pune</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright text-center">
+                <p>&copy; 2023 Sri Radha Krishna PG. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Form submission handling
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your booking request! We will contact you shortly.');
+            this.reset();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
